@@ -1,0 +1,3493 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apexcify Technologies - AI-Powered Digital Innovation</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            /* Primary Colors - Blue Theme */
+            --primary: #0066ff; /* Vibrant blue */
+            --secondary: #00c9ff; /* Bright cyan */
+            --accent: #003d99; /* Dark blue */
+            
+            /* Additional Vibrant Colors */
+            --turquoise: #06ffa5; /* Bright turquoise */
+            --orange: #ff5400; /* Vibrant orange */
+            --blue: #00c9ff; /* Bright blue */
+            --green: #39ff14; /* Neon green */
+            --magenta: #ff00ff; /* Bright magenta */
+            --red: #ff0000; /* Bright red */
+            --pink: #ff69b4; /* Bright pink */
+            --purple: #9d4edd; /* Vibrant purple */
+            --yellow: #ffcc00; /* Bright yellow */
+            
+            /* Neutral Colors */
+            --light: #e0f7fa; /* Light blue background */
+            --dark: #0a0e27; /* Dark blue-black */
+            --gray: #64748b;
+            --success: #10b981;
+            
+            /* Transition */
+            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            
+            /* Gradients - Blue Theme */
+            --gradient-1: linear-gradient(135deg, #0066ff 0%, #003d99 100%); /* Blue gradient */
+            --gradient-2: linear-gradient(135deg, #00c9ff 0%, #0066ff 100%); /* Cyan to blue gradient */
+            --gradient-3: linear-gradient(135deg, #003d99 0%, #0066ff 100%); /* Dark blue gradient */
+            --gradient-4: linear-gradient(135deg, #06ffa5 0%, #00c9ff 100%); /* Turquoise to blue gradient */
+            --gradient-5: linear-gradient(135deg, #ff5400 0%, #ff00ff 100%); /* Orange to magenta gradient */
+            --gradient-6: linear-gradient(135deg, #39ff14 0%, #00c9ff 100%); /* Green to blue gradient */
+            --gradient-dark: linear-gradient(135deg, #0a0e27 0%, #1a1f3a 100%); /* Dark gradient */
+            
+            /* Colorful Logo Gradient */
+            --logo-gradient: linear-gradient(135deg, #ff0000 0%, #ff69b4 15%, #9d4edd 30%, #0066ff 45%, #06ffa5 60%, #ffcc00 75%, #ff5400 90%, #ff00ff 100%); /* Multi-color gradient */
+            
+            /* Glass Effect */
+            --glass-bg: rgba(255, 255, 255, 0.1);
+            --glass-border: rgba(255, 255, 255, 0.2);
+            
+            /* Glow Effects */
+            --neon-glow: 0 0 15px rgba(0, 102, 255, 0.7);
+            --neon-glow-turquoise: 0 0 15px rgba(6, 255, 165, 0.7);
+            --neon-glow-orange: 0 0 15px rgba(255, 84, 0, 0.7);
+            --neon-glow-blue: 0 0 15px rgba(0, 201, 255, 0.7);
+            --neon-glow-green: 0 0 15px rgba(57, 255, 20, 0.7);
+            --neon-glow-magenta: 0 0 15px rgba(255, 0, 255, 0.7);
+            --neon-glow-red: 0 0 15px rgba(255, 0, 0, 0.7);
+            --neon-glow-pink: 0 0 15px rgba(255, 105, 180, 0.7);
+            --neon-glow-purple: 0 0 15px rgba(157, 78, 221, 0.7);
+            --neon-glow-yellow: 0 0 15px rgba(255, 204, 0, 0.7);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            color: var(--dark);
+            overflow-x: hidden;
+            background-color: var(--light);
+            font-size: 16px;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: var(--light);
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: var(--primary);
+            border-radius: 5px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: var(--secondary);
+        }
+
+        /* Animated Background - Blue Theme */
+        .animated-bg {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            background: linear-gradient(45deg, #e0f7fa, #b3e5fc, #81d4fa, #4fc3f7, #29b6f6, #03a9f4, #039be5, #0288d1, #0277bd);
+            background-size: 800% 800%;
+            animation: gradientShift 25s ease infinite;
+        }
+
+        @keyframes gradientShift {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        /* Glassmorphism Particles */
+        .particles {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            overflow: hidden;
+            pointer-events: none;
+        }
+
+        .particle {
+            position: absolute;
+            background: var(--glass-bg);
+            backdrop-filter: blur(5px);
+            border: 1px solid var(--glass-border);
+            border-radius: 50%;
+            pointer-events: none;
+            animation: float 30s infinite linear;
+            will-change: transform;
+        }
+
+        @keyframes float {
+            0% {
+                transform: translateY(0) translateX(0) rotate(0deg);
+                opacity: 0;
+            }
+            10% {
+                opacity: 0.6;
+            }
+            90% {
+                opacity: 0.6;
+            }
+            100% {
+                transform: translateY(-100vh) translateX(100px) rotate(360deg);
+                opacity: 0;
+            }
+        }
+
+        /* Neural Connections */
+        .neural-connections {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            pointer-events: none;
+        }
+
+        .connection {
+            position: absolute;
+            height: 2px;
+            background: linear-gradient(90deg, transparent, rgba(0, 102, 255, 0.3), transparent);
+            transform-origin: left center;
+            animation: pulse 8s infinite;
+            will-change: opacity;
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 0.2; }
+            50% { opacity: 0.5; }
+        }
+
+        /* Preloader */
+        .preloader {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: var(--gradient-dark);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+            transition: opacity 0.8s ease;
+        }
+
+        .preloader.hidden {
+            opacity: 0;
+            pointer-events: none;
+        }
+
+        .ai-loader {
+            width: 100px;
+            height: 100px;
+            position: relative;
+            margin-bottom: 25px;
+        }
+
+        .ai-loader-circle {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+            border: 4px solid transparent;
+            border-top-color: var(--primary);
+            border-right-color: var(--secondary);
+            animation: spin 2s linear infinite;
+            will-change: transform;
+        }
+
+        .ai-loader-circle:nth-child(2) {
+            width: 75%;
+            height: 75%;
+            top: 12.5%;
+            left: 12.5%;
+            border-top-color: var(--accent);
+            border-right-color: var(--primary);
+            animation-duration: 2.5s;
+            animation-direction: reverse;
+        }
+
+        .ai-loader-circle:nth-child(3) {
+            width: 50%;
+            height: 50%;
+            top: 25%;
+            left: 25%;
+            border-top-color: var(--turquoise);
+            border-right-color: var(--accent);
+            animation-duration: 3s;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        .preloader-text {
+            color: white;
+            font-family: 'Orbitron', sans-serif;
+            font-size: 1.2rem;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+        }
+
+        /* Header & Navigation */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            padding: 15px 0;
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+            z-index: 1000;
+            transition: var(--transition);
+            will-change: box-shadow;
+        }
+
+        header.scrolled {
+            padding: 10px 0;
+            background: rgba(255, 255, 255, 0.95);
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 1.8rem;
+            font-weight: 700;
+            background: var(--logo-gradient);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            text-decoration: none;
+            transition: var(--transition);
+            animation: colorShift 8s ease infinite;
+        }
+
+        @keyframes colorShift {
+            0% { filter: hue-rotate(0deg); }
+            50% { filter: hue-rotate(180deg); }
+            100% { filter: hue-rotate(360deg); }
+        }
+
+        .logo i {
+            margin-right: 10px;
+            font-size: 1.8rem;
+            background: var(--logo-gradient);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            animation: colorShift 8s ease infinite;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            align-items: center;
+        }
+
+        .nav-links li {
+            margin-left: 30px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--dark);
+            font-weight: 600;
+            font-size: 0.95rem;
+            position: relative;
+            transition: var(--transition);
+            font-family: 'Space Grotesk', sans-serif;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 3px;
+            background: var(--gradient-1);
+            transition: var(--transition);
+            border-radius: 2px;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary);
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        .nav-actions {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .nav-search {
+            position: relative;
+        }
+
+        .nav-search input {
+            padding: 8px 15px 8px 40px;
+            border: 2px solid #e2e8f0;
+            border-radius: 30px;
+            font-size: 0.9rem;
+            width: 200px;
+            transition: var(--transition);
+            background: #f8fafc;
+        }
+
+        .nav-search input:focus {
+            outline: none;
+            border-color: var(--primary);
+            background: white;
+            width: 250px;
+        }
+
+        .nav-search i {
+            position: absolute;
+            left: 15px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: var(--gray);
+        }
+
+        .hamburger {
+            display: none;
+            cursor: pointer;
+            background: none;
+            border: none;
+            font-size: 1.8rem;
+            color: var(--primary);
+            transition: var(--transition);
+        }
+
+        /* AI Assistant Button */
+        .ai-assistant {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 60px;
+            height: 60px;
+            background: var(--logo-gradient);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.5rem;
+            cursor: pointer;
+            box-shadow: 0 5px 20px rgba(0, 102, 255, 0.4);
+            z-index: 999;
+            transition: var(--transition);
+            animation: pulse 2s infinite, colorShift 8s ease infinite;
+        }
+
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(0, 102, 255, 0.7); }
+            70% { box-shadow: 0 0 0 15px rgba(0, 102, 255, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(0, 102, 255, 0); }
+        }
+
+        .ai-assistant:hover {
+            transform: scale(1.1);
+            box-shadow: 0 8px 25px rgba(0, 102, 255, 0.6);
+        }
+
+        /* AI Chat Window */
+        .ai-chat-window {
+            position: fixed;
+            bottom: 100px;
+            right: 30px;
+            width: 350px;
+            height: 450px;
+            background: white;
+            border-radius: 16px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+            display: none;
+            flex-direction: column;
+            z-index: 998;
+            overflow: hidden;
+            animation: slideUp 0.3s ease;
+        }
+
+        @keyframes slideUp {
+            from { transform: translateY(50px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+
+        .ai-chat-header {
+            background: var(--logo-gradient);
+            color: white;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: relative;
+            z-index: 10;
+        }
+
+        .ai-chat-header h3 {
+            font-family: 'Space Grotesk', sans-serif;
+            font-weight: 600;
+            font-size: 1.1rem;
+        }
+
+        .ai-chat-close {
+            background: rgba(255, 255, 255, 0.2);
+            border: none;
+            color: white;
+            font-size: 1.2rem;
+            cursor: pointer;
+            transition: var(--transition);
+            width: 30px;
+            height: 30px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            z-index: 20;
+            position: relative;
+        }
+
+        .ai-chat-close:hover {
+            background: rgba(255, 255, 255, 0.3);
+            transform: rotate(90deg);
+        }
+
+        .ai-chat-body {
+            flex: 1;
+            padding: 20px;
+            overflow-y: auto;
+            background: #f8fafc;
+        }
+
+        .ai-message {
+            margin-bottom: 15px;
+            display: flex;
+            align-items: flex-start;
+        }
+
+        .ai-message.user {
+            justify-content: flex-end;
+        }
+
+        .ai-message-avatar {
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            background: var(--gradient-1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 0.9rem;
+            margin-right: 10px;
+            flex-shrink: 0;
+        }
+
+        .ai-message.user .ai-message-avatar {
+            background: var(--gradient-2);
+            margin-right: 0;
+            margin-left: 10px;
+        }
+
+        .ai-message-content {
+            background: white;
+            padding: 12px 15px;
+            border-radius: 18px;
+            max-width: 80%;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+        }
+
+        .ai-message.user .ai-message-content {
+            background: var(--gradient-1);
+            color: white;
+        }
+
+        .ai-chat-input {
+            padding: 15px;
+            border-top: 1px solid #e2e8f0;
+            display: flex;
+        }
+
+        .ai-chat-input input {
+            flex: 1;
+            padding: 10px 15px;
+            border: 1px solid #e2e8f0;
+            border-radius: 30px;
+            font-size: 0.95rem;
+            outline: none;
+            transition: var(--transition);
+        }
+
+        .ai-chat-input input:focus {
+            border-color: var(--primary);
+        }
+
+        .ai-chat-send {
+            background: var(--gradient-1);
+            border: none;
+            border-radius: 50%;
+            width: 36px;
+            height: 36px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            margin-left: 10px;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .ai-chat-send:hover {
+            transform: scale(1.1);
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+            background: var(--gradient-dark);
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('images/background1.jpeg') center/cover;
+            opacity: 0.15;
+            z-index: 0;
+        }
+
+        .hero-content {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 20px;
+            text-align: center;
+            color: white;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-badge {
+            display: inline-block;
+            padding: 8px 20px;
+            background: var(--glass-bg);
+            backdrop-filter: blur(10px);
+            border: 1px solid var(--glass-border);
+            border-radius: 30px;
+            font-size: 0.9rem;
+            margin-bottom: 25px;
+            font-weight: 600;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .hero h1 {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            font-weight: 800;
+            line-height: 1.2;
+            background: linear-gradient(to right, #ffffff, #e0f7fa, #b3e5fc, #81d4fa, #4fc3f7);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            margin-bottom: 30px;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+            color: rgba(255, 255, 255, 0.9);
+            font-weight: 300;
+            line-height: 1.7;
+        }
+
+        .hero-buttons {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        /* Enhanced Button Styles */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 180px;
+            height: 50px;
+            border-radius: 50px;
+            font-weight: 600;
+            text-decoration: none;
+            font-size: 1rem;
+            cursor: pointer;
+            border: none;
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+            will-change: transform, box-shadow;
+            font-family: 'Space Grotesk', sans-serif;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            transition: var(--transition);
+            border-radius: 50px;
+        }
+
+        /* Primary Button - Blue Gradient */
+        .btn-primary {
+            color: white;
+            background: var(--gradient-1);
+        }
+
+        .btn-primary::before {
+            background: var(--gradient-1);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(0, 102, 255, 0.4);
+        }
+
+        /* Secondary Button - Cyan Gradient */
+        .btn-secondary {
+            color: white;
+            background: var(--gradient-2);
+        }
+
+        .btn-secondary::before {
+            background: var(--gradient-2);
+        }
+
+        .btn-secondary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(0, 201, 255, 0.4);
+        }
+
+        /* Accent Button - Dark Blue Gradient */
+        .btn-accent {
+            color: white;
+            background: var(--gradient-3);
+        }
+
+        .btn-accent::before {
+            background: var(--gradient-3);
+        }
+
+        .btn-accent:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(0, 61, 153, 0.4);
+        }
+
+        /* Turquoise Button */
+        .btn-turquoise {
+            color: white;
+            background: var(--gradient-4);
+        }
+
+        .btn-turquoise::before {
+            background: var(--gradient-4);
+        }
+
+        .btn-turquoise:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(6, 255, 165, 0.4);
+        }
+
+        /* Orange Button */
+        .btn-orange {
+            color: white;
+            background: var(--gradient-5);
+        }
+
+        .btn-orange::before {
+            background: var(--gradient-5);
+        }
+
+        .btn-orange:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(255, 84, 0, 0.4);
+        }
+
+        /* Green Button */
+        .btn-green {
+            color: white;
+            background: var(--gradient-6);
+        }
+
+        .btn-green::before {
+            background: var(--gradient-6);
+        }
+
+        .btn-green:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(57, 255, 20, 0.4);
+        }
+
+        /* Outline Button */
+        .btn-outline {
+            background: transparent;
+            color: white;
+            border: 2px solid rgba(255, 255, 255, 0.7);
+        }
+
+        .btn-outline:hover {
+            color: var(--primary);
+            background: white;
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(255, 255, 255, 0.3);
+        }
+
+        /* Services Section - Updated with Light Background */
+        .section {
+            padding: 100px 0;
+            position: relative;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .section-title h2 {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 2.8rem;
+            margin-bottom: 15px;
+            position: relative;
+            display: inline-block;
+            font-weight: 700;
+        }
+
+        .section-title h2::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            border-radius: 2px;
+        }
+
+        .section-title p {
+            max-width: 700px;
+            margin: 20px auto 0;
+            font-size: 1.1rem;
+            font-weight: 400;
+        }
+
+        /* Services Section Specific Styles */
+        #services {
+            background-color: #f0f8ff; /* Light blue background */
+            position: relative;
+            z-index: 1;
+        }
+
+        #services .section-title h2 {
+            color: #021a3e; /* Dark blue for headings */
+            background: none;
+            -webkit-background-clip: initial;
+            background-clip: initial;
+            color: #021a3e;
+        }
+
+        #services .section-title h2::after {
+            background: var(--gradient-1); /* Blue underline */
+        }
+
+        #services .section-title p {
+            color: #333; /* Dark gray for description text */
+        }
+
+        .services-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .service-card {
+            background: white;
+            border-radius: 16px;
+            padding: 30px;
+            text-align: center;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+            transition: var(--transition);
+            will-change: transform, box-shadow;
+            position: relative;
+            overflow: hidden;
+            width: 280px;
+            height: 340px;
+            display: flex;
+            flex-direction: column;
+            opacity: 0;
+            transform: translateY(50px) scale(0.9);
+            animation: cardReveal 0.8s ease forwards;
+        }
+
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: var(--gradient-1);
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: var(--transition);
+            border-radius: 2px;
+        }
+
+        .service-card:nth-child(1)::before {
+            background: var(--gradient-4);
+        }
+
+        .service-card:nth-child(2)::before {
+            background: var(--gradient-5);
+        }
+
+        .service-card:nth-child(3)::before {
+            background: var(--gradient-6);
+        }
+
+        .service-card:nth-child(4)::before {
+            background: var(--gradient-4);
+        }
+
+        .service-card:nth-child(5)::before {
+            background: var(--gradient-5);
+        }
+
+        .service-card:nth-child(6)::before {
+            background: var(--gradient-6);
+        }
+
+        .service-card:hover {
+            transform: translateY(-8px) scale(1.02);
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+        }
+
+        .service-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .service-icon {
+            width: 70px;
+            height: 80px;
+            background: var(--gradient-1);
+            border-radius: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            font-size: 2rem;
+            color: white;
+            transition: var(--transition);
+        }
+
+        .service-card:nth-child(1) .service-icon {
+            background: var(--gradient-4);
+        }
+
+        .service-card:nth-child(2) .service-icon {
+            background: var(--gradient-5);
+        }
+
+        .service-card:nth-child(3) .service-icon {
+            background: var(--gradient-6);
+        }
+
+        .service-card:nth-child(4) .service-icon {
+            background: var(--gradient-4);
+        }
+
+        .service-card:nth-child(5) .service-icon {
+            background: var(--gradient-5);
+        }
+
+        .service-card:nth-child(6) .service-icon {
+            background: var(--gradient-6);
+        }
+
+        .service-card h3 {
+            font-size: 1.2rem;
+            margin-bottom: 15px;
+            color: #021a3e; /* Dark blue for service headings */
+            font-weight: 700;
+            font-family: 'Space Grotesk', sans-serif;
+        }
+
+        .service-card p {
+            color: #333; /* Dark gray for service descriptions */
+            margin-bottom: 20px;
+            line-height: 1.6;
+            font-size: 0.95rem;
+            flex-grow: 1;
+        }
+
+        .service-card .btn {
+            margin-top: auto;
+        }
+
+        .service-card:nth-child(1) .btn {
+            background: var(--gradient-4);
+        }
+
+        .service-card:nth-child(2) .btn {
+            background: var(--gradient-5);
+        }
+
+        .service-card:nth-child(3) .btn {
+            background: var(--gradient-6);
+        }
+
+        .service-card:nth-child(4) .btn {
+            background: var(--gradient-4);
+        }
+
+        .service-card:nth-child(5) .btn {
+            background: var(--gradient-5);
+        }
+
+        .service-card:nth-child(6) .btn {
+            background: var(--gradient-6);
+        }
+
+        /* Portfolio Section - Row Layout */
+        .portfolio {
+            background: linear-gradient(to bottom, #e0f7fa, #b3e5fc, #81d4fa);
+        }
+
+        .filter-buttons {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-bottom: 40px;
+        }
+
+        .filter-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 190px;
+            height: 50px;
+            background: white;
+            border: 2px solid transparent;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: var(--transition);
+            font-weight: 600;
+            color: var(--dark);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+            font-size: 0.95rem;
+            font-family: 'Space Grotesk', sans-serif;
+        }
+
+        .filter-btn.active,
+        .filter-btn:hover {
+            color: white;
+            background: var(--gradient-1);
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(0, 102, 255, 0.3);
+        }
+
+        .portfolio-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .portfolio-item {
+            position: relative;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+            cursor: pointer;
+            transition: var(--transition);
+            width: 280px;
+            height: 200px;
+            will-change: transform;
+            opacity: 0;
+            transform: translateY(50px) scale(0.9);
+            animation: cardReveal 0.8s ease forwards;
+        }
+
+        .portfolio-item:hover {
+            transform: translateY(-8px) scale(1.02);
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+        }
+
+        .portfolio-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+            will-change: transform;
+        }
+
+        .portfolio-item:hover img {
+            transform: scale(1.08);
+        }
+
+        .portfolio-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(to top, rgba(8, 13, 44, 0.95), rgba(0, 65, 162, 0.8));
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            padding: 20px;
+            opacity: 0;
+            transition: var(--transition);
+        }
+
+        .portfolio-item:nth-child(2) .portfolio-overlay {
+            background: linear-gradient(to top, rgba(10, 14, 39, 0.95), rgba(0, 201, 255, 0.8));
+        }
+
+        .portfolio-item:nth-child(3) .portfolio-overlay {
+            background: linear-gradient(to top, rgba(10, 14, 39, 0.95), rgba(0, 61, 153, 0.8));
+        }
+
+        .portfolio-item:nth-child(4) .portfolio-overlay {
+            background: linear-gradient(to top, rgba(10, 14, 39, 0.95), rgba(6, 255, 165, 0.8));
+        }
+
+        .portfolio-item:nth-child(5) .portfolio-overlay {
+            background: linear-gradient(to top, rgba(10, 14, 39, 0.95), rgba(255, 84, 0, 0.8));
+        }
+
+        .portfolio-item:nth-child(6) .portfolio-overlay {
+            background: linear-gradient(to top, rgba(10, 14, 39, 0.95), rgba(57, 255, 20, 0.8));
+        }
+
+        .portfolio-item:hover .portfolio-overlay {
+            opacity: 1;
+        }
+
+        .portfolio-info h3 {
+            color: rgb(255, 255, 255);
+            font-size: 1.2rem;
+            margin-bottom: 5px;
+            font-family: 'Space Grotesk', sans-serif;
+            font-weight: 700;
+        }
+
+        .portfolio-info p {
+            color: rgba(255, 255, 255, 0.9);
+            font-size: 0.95rem;
+        }
+
+        /* Team Section - Enhanced Design */
+        .team {
+            background: linear-gradient(135deg, #e0f7fa, #b3e5fc, #81d4fa, #4fc3f7, #29b6f6, #03a9f4);
+            position: relative;
+        }
+
+        .team::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: 
+                radial-gradient(circle at 10% 20%, rgba(0, 102, 255, 0.05) 0%, transparent 50%),
+                radial-gradient(circle at 90% 80%, rgba(0, 201, 255, 0.05) 0%, transparent 50%),
+                radial-gradient(circle at 50% 50%, rgba(6, 255, 165, 0.05) 0%, transparent 50%);
+            z-index: 0;
+        }
+
+        .team-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+            max-width: 1200px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+
+        .team-member {
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            transition: var(--transition);
+            will-change: transform;
+            position: relative;
+            width: 260px;
+            height: 420px;
+            display: flex;
+            flex-direction: column;
+            transform-style: preserve-3d;
+            perspective: 1000px;
+        }
+
+        .team-member::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: var(--gradient-1);
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: var(--transition);
+            z-index: 2;
+        }
+
+        .team-member:nth-child(2)::before {
+            background: var(--gradient-2);
+        }
+
+        .team-member:nth-child(3)::before {
+            background: var(--gradient-3);
+        }
+
+        .team-member:nth-child(4)::before {
+            background: var(--gradient-4);
+        }
+
+        .team-member:hover {
+            transform: translateY(-15px) rotateX(5deg);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+        }
+
+        .team-member:hover::before {
+            transform: scaleX(1);
+        }
+
+        .team-img {
+            position: relative;
+            height: 240px;
+            overflow: hidden;
+            background: linear-gradient(135deg, #b3e5fc, #81d4fa);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .team-img img {
+            width: 180px;
+            height: 180px;
+            object-fit: cover;
+            transition: var(--transition);
+            will-change: transform;
+            border-radius: 50%;
+            border: 5px solid rgba(255, 255, 255, 0.8);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+        }
+
+        .team-member:hover .team-img img {
+            transform: scale(1.1) rotate(5deg);
+        }
+
+        .team-social {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background: linear-gradient(to top, rgba(10, 14, 39, 0.9), transparent);
+            padding: 20px 15px 15px;
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            transform: translateY(100%);
+            transition: var(--transition);
+            z-index: 2;
+        }
+
+        .team-member:hover .team-social {
+            transform: translateY(0);
+        }
+
+        .team-social a {
+            width: 36px;
+            height: 36px;
+            background: rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(10px);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            transition: var(--transition);
+            font-size: 1rem;
+        }
+
+        .team-social a:hover {
+            background: var(--gradient-1);
+            transform: translateY(-5px) rotate(10deg);
+            box-shadow: 0 5px 15px rgba(0, 102, 255, 0.4);
+        }
+
+        .team-member:nth-child(2) .team-social a:hover {
+            background: var(--gradient-2);
+            box-shadow: 0 5px 15px rgba(0, 201, 255, 0.4);
+        }
+
+        .team-member:nth-child(3) .team-social a:hover {
+            background: var(--gradient-3);
+            box-shadow: 0 5px 15px rgba(0, 61, 153, 0.4);
+        }
+
+        .team-member:nth-child(4) .team-social a:hover {
+            background: var(--gradient-4);
+            box-shadow: 0 5px 15px rgba(6, 255, 165, 0.4);
+        }
+
+        .team-info {
+            padding: 25px 15px;
+            text-align: center;
+            background: white;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .team-info h3 {
+            font-size: 1.2rem;
+            margin-bottom: 8px;
+            color: var(--dark);
+            font-weight: 700;
+            font-family: 'Space Grotesk', sans-serif;
+        }
+
+        .team-info p {
+            color: var(--gray);
+            font-size: 0.95rem;
+            font-weight: 500;
+            margin-bottom: 10px;
+        }
+
+        .team-info .position {
+            display: inline-block;
+            padding: 4px 12px;
+            background: rgba(0, 102, 255, 0.1);
+            color: var(--primary);
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+
+        .team-member:nth-child(2) .team-info .position {
+            background: rgba(0, 201, 255, 0.1);
+            color: var(--secondary);
+        }
+
+        .team-member:nth-child(3) .team-info .position {
+            background: rgba(0, 61, 153, 0.1);
+            color: var(--accent);
+        }
+
+        .team-member:nth-child(4) .team-info .position {
+            background: rgba(6, 255, 165, 0.1);
+            color: var(--turquoise);
+        }
+
+        .team-info .project {
+            display: inline-block;
+            padding: 3px 10px;
+            background: rgba(0, 102, 255, 0.05);
+            color: var(--primary);
+            border-radius: 15px;
+            font-size: 0.8rem;
+            font-weight: 500;
+            transition: var(--transition);
+        }
+
+        .team-member:hover .team-info .project {
+            background: rgba(0, 0, 255, 0.646);
+            color: white;
+            transform: scale(1.05);
+        }
+
+        .team-member:nth-child(2) .team-info .project {
+            background: rgba(0, 200, 255, 0.652);
+            color: white;
+        }
+
+        .team-member:nth-child(2):hover .team-info .project {
+            background: rgb(111, 168, 6);
+            color: white;
+        }
+
+        .team-member:nth-child(3) .team-info .project {
+            background: rgba(7, 27, 56, 0.341);
+            color: white;
+        }
+
+        .team-member:nth-child(3):hover .team-info .project {
+            background: red;
+            color: white;
+        }
+
+        .team-member:nth-child(4) .team-info .project {
+            background: rgba(4, 146, 94, 0.285);
+            color:rgb(1, 98, 2);
+        }
+
+        .team-member:nth-child(4):hover .team-info .project {
+            background: var(--gradient-4);
+        }
+
+        /* AI Insights Section - Row Layout */
+        .ai-insights {
+            background: linear-gradient(135deg, #e0f7fa, #b3e5fc, #81d4fa);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .ai-insights::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: 
+                radial-gradient(circle at 10% 20%, rgba(0, 102, 255, 0.05) 0%, transparent 50%),
+                radial-gradient(circle at 90% 80%, rgba(0, 201, 255, 0.05) 0%, transparent 50%),
+                radial-gradient(circle at 50% 50%, rgba(6, 255, 165, 0.05) 0%, transparent 50%);
+            z-index: 0;
+        }
+
+        .insights-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+            max-width: 1200px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+
+        .insight-card {
+            background: white;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            transition: var(--transition);
+            will-change: transform;
+            position: relative;
+            width: 350px;
+            height: 420px;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .insight-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: var(--gradient-1);
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: var(--transition);
+            z-index: 2;
+        }
+
+        .insight-card:nth-child(2)::before {
+            background: var(--gradient-2);
+        }
+
+        .insight-card:nth-child(3)::before {
+            background: var(--gradient-3);
+        }
+
+        .insight-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+        }
+
+        .insight-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .insight-img {
+            height: 200px;
+            overflow: hidden;
+        }
+
+        .insight-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+
+        .insight-card:hover .insight-img img {
+            transform: scale(1.05);
+        }
+
+        .insight-content {
+            padding: 25px;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .insight-date {
+            display: inline-block;
+            margin-bottom: 12px;
+            padding: 5px 15px;
+            background: rgba(0, 102, 255, 0.1);
+            color: var(--primary);
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+        }
+
+        .insight-card:nth-child(2) .insight-date {
+            background: rgba(0, 201, 255, 0.1);
+            color: var(--secondary);
+        }
+
+        .insight-card:nth-child(3) .insight-date {
+            background: rgba(0, 61, 153, 0.1);
+            color: var(--accent);
+        }
+
+        .insight-content h3 {
+            font-size: 1.2rem;
+            margin-bottom: 15px;
+            color: var(--dark);
+            font-weight: 700;
+            font-family: 'Space Grotesk', sans-serif;
+        }
+
+        .insight-content p {
+            color: var(--gray);
+            margin-bottom: 20px;
+            line-height: 1.6;
+            flex-grow: 1;
+        }
+
+        .insight-content .btn {
+            align-self: flex-start;
+        }
+
+        .insight-card:nth-child(1) .btn {
+            background: var(--gradient-1);
+        }
+
+        .insight-card:nth-child(2) .btn {
+            background: var(--gradient-2);
+        }
+
+        .insight-card:nth-child(3) .btn {
+            background: var(--gradient-3);
+        }
+
+        /* Testimonials Section */
+        .testimonials {
+            background: linear-gradient(135deg, #e0f7fa, #b3e5fc, #81d4fa);
+        }
+
+        .testimonial-slider {
+            max-width: 900px;
+            margin: 0 auto;
+            position: relative;
+        }
+
+        .testimonial {
+            background: white;
+            border-radius: 16px;
+            padding: 40px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            text-align: center;
+            display: none;
+            position: relative;
+        }
+
+        .testimonial.active {
+            display: block;
+            animation: fadeIn 0.8s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .testimonial-text {
+            font-style: italic;
+            color: var(--gray);
+            margin-bottom: 25px;
+            font-size: 1.1rem;
+            line-height: 1.8;
+            position: relative;
+        }
+
+        .testimonial-text::before {
+            content: '"';
+            font-size: 4rem;
+            color: var(--primary);
+            opacity: 0.2;
+            position: absolute;
+            top: -20px;
+            left: -20px;
+        }
+
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .author-img {
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            overflow: hidden;
+            margin-right: 20px;
+            border: 3px solid var(--accent);
+        }
+
+        .author-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .author-info h4 {
+            font-size: 1.2rem;
+            margin-bottom: 5px;
+            color: var(--dark);
+            font-weight: 700;
+            font-family: 'Space Grotesk', sans-serif;
+        }
+
+        .author-info p {
+            color: var(--gray);
+            font-size: 1rem;
+        }
+
+        .testimonial-nav {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .testimonial-prev,
+        .testimonial-next {
+            width: 50px;
+            height: 50px;
+            background: var(--gradient-1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            cursor: pointer;
+            transition: var(--transition);
+            box-shadow: 0 5px 15px rgba(0, 102, 255, 0.3);
+        }
+
+        .testimonial-prev:hover,
+        .testimonial-next:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(0, 102, 255, 0.4);
+        }
+
+        .testimonial-dots {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-top: 20px;
+        }
+
+        .dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background: #ddd;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .dot.active {
+            background: var(--gradient-1);
+            transform: scale(1.3);
+        }
+
+        /* Contact Section - Updated Layout */
+        .contact {
+            background: linear-gradient(135deg, #e0f7fa, #b3e5fc, #81d4fa);
+        }
+
+        .contact-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 40px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .contact-form-wrapper {
+            flex: 1;
+            min-width: 300px;
+        }
+
+        .contact-info-wrapper {
+            flex: 1;
+            min-width: 300px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .contact-form {
+            background: white;
+            border-radius: 16px;
+            padding: 40px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+        }
+
+        .contact-info {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+        }
+
+        .info-item {
+            background: white;
+            border-radius: 16px;
+            padding: 30px 25px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            transition: var(--transition);
+            will-change: transform;
+            height: 220px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .info-item::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, rgba(0, 102, 255, 0.05), rgba(0, 201, 255, 0.05));
+            opacity: 0;
+            transition: var(--transition);
+        }
+
+        .info-item:hover::before {
+            opacity: 1;
+        }
+
+        .info-item:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+        }
+
+        .info-icon {
+            width: 70px;
+            height: 70px;
+            background: var(--gradient-3);
+            border-radius: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            color: white;
+            font-size: 1.8rem;
+            transition: var(--transition);
+            position: relative;
+            z-index: 1;
+        }
+
+        .info-item:nth-child(2) .info-icon {
+            background: var(--gradient-4);
+        }
+
+        .info-item:nth-child(3) .info-icon {
+            background: var(--gradient-6);
+        }
+
+        .info-item:nth-child(4) .info-icon {
+            background: var(--gradient-2);
+        }
+
+        .info-item:hover .info-icon {
+            transform: scale(1.1) rotate(5deg);
+        }
+
+        .info-item h3 {
+            font-size: 1.3rem;
+            margin-bottom: 10px;
+            color: var(--dark);
+            font-weight: 700;
+            font-family: 'Space Grotesk', sans-serif;
+            position: relative;
+            z-index: 1;
+        }
+
+        .info-item p {
+            color: var(--gray);
+            line-height: 1.7;
+            font-size: 1rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: var(--dark);
+            font-size: 1rem;
+            font-family: 'Space Grotesk', sans-serif;
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 12px 20px;
+            border: 2px solid #e2e8f0;
+            border-radius: 8px;
+            font-size: 1rem;
+            transition: var(--transition);
+            background: #f8fafc;
+            font-family: 'Inter', sans-serif;
+        }
+
+        .form-control:focus {
+            outline: none;
+            border-color: var(--primary);
+            background: white;
+            box-shadow: 0 0 0 4px rgba(0, 102, 255, 0.1);
+        }
+
+        textarea.form-control {
+            resize: vertical;
+            min-height: 140px;
+        }
+
+        /* Footer - Enhanced Design */
+        footer {
+            background: var(--gradient-dark);
+            color: white;
+            padding: 80px 0 20px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        footer::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: 
+                radial-gradient(circle at 10% 20%, rgba(0, 102, 255, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 90% 80%, rgba(0, 201, 255, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 50% 50%, rgba(6, 255, 165, 0.1) 0%, transparent 50%);
+            z-index: 0;
+        }
+
+        .footer-container {
+            width: 100%;
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 20px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .footer-top {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 60px;
+            gap: 40px;
+        }
+
+        .footer-about {
+            flex: 1;
+            min-width: 300px;
+        }
+
+        .footer-logo {
+            display: flex;
+            align-items: center;
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 2.2rem;
+            font-weight: 700;
+            background: var(--logo-gradient);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            text-decoration: none;
+            margin-bottom: 20px;
+            animation: colorShift 8s ease infinite;
+        }
+
+        .footer-logo i {
+            margin-right: 12px;
+            font-size: 2.2rem;
+            background: var(--logo-gradient);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            animation: colorShift 8s ease infinite;
+        }
+
+        .footer-about p {
+            color: rgba(255, 255, 255, 0.8);
+            font-size: 1rem;
+            line-height: 1.7;
+            max-width: 400px;
+        }
+
+        .footer-subscribe {
+            flex: 1;
+            min-width: 300px;
+            max-width: 500px;
+        }
+
+        .footer-subscribe h3 {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            color: white;
+            font-weight: 600;
+        }
+
+        .footer-subscribe p {
+            color: rgba(255, 255, 255, 0.8);
+            margin-bottom: 20px;
+            font-size: 1rem;
+        }
+
+        .subscribe-form {
+            display: flex;
+            gap: 10px;
+        }
+
+        .subscribe-form input {
+            flex: 1;
+            padding: 15px 20px;
+            border: none;
+            border-radius: 50px;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            color: white;
+            font-size: 1rem;
+            transition: var(--transition);
+        }
+
+        .subscribe-form input::placeholder {
+            color: rgba(255, 255, 255, 0.6);
+        }
+
+        .subscribe-form input:focus {
+            outline: none;
+            background: rgba(255, 255, 255, 0.15);
+            box-shadow: 0 0 0 3px rgba(0, 102, 255, 0.3);
+        }
+
+        .subscribe-form button {
+            padding: 15px 25px;
+            background: var(--gradient-1);
+            border: none;
+            border-radius: 50px;
+            color: white;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+            font-size: 1rem;
+            font-family: 'Space Grotesk', sans-serif;
+            white-space: nowrap;
+        }
+
+        .subscribe-form button:hover {
+            background: var(--gradient-2);
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(0, 102, 255, 0.4);
+        }
+
+        .footer-middle {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            margin-bottom: 60px;
+            gap: 40px;
+        }
+
+        .footer-links {
+            flex: 1;
+            min-width: 200px;
+        }
+
+        .footer-links h3 {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 1.3rem;
+            margin-bottom: 20px;
+            color: white;
+            font-weight: 600;
+            position: relative;
+            display: inline-block;
+        }
+
+        .footer-links h3::after {
+            content: '';
+            position: absolute;
+            bottom: -8px;
+            left: 0;
+            width: 40px;
+            height: 3px;
+            background: var(--gradient-1);
+            border-radius: 2px;
+        }
+
+        .footer-links ul {
+            list-style: none;
+        }
+
+        .footer-links ul li {
+            margin-bottom: 12px;
+        }
+
+        .footer-links ul li a {
+            color: rgba(255, 255, 255, 0.8);
+            text-decoration: none;
+            transition: var(--transition);
+            font-size: 1rem;
+            display: inline-block;
+        }
+
+        .footer-links ul li a:hover {
+            color: white;
+            transform: translateX(5px);
+        }
+
+        .footer-contact {
+            flex: 1;
+            min-width: 200px;
+        }
+
+        .footer-contact h3 {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 1.3rem;
+            margin-bottom: 20px;
+            color: white;
+            font-weight: 600;
+            position: relative;
+            display: inline-block;
+        }
+
+        .footer-contact h3::after {
+            content: '';
+            position: absolute;
+            bottom: -8px;
+            left: 0;
+            width: 40px;
+            height: 3px;
+            background: var(--gradient-1);
+            border-radius: 2px;
+        }
+
+        .footer-contact ul {
+            list-style: none;
+        }
+
+        .footer-contact ul li {
+            margin-bottom: 15px;
+            display: flex;
+            align-items: flex-start;
+        }
+
+        .footer-contact ul li i {
+            color: var(--secondary);
+            margin-right: 10px;
+            margin-top: 5px;
+            font-size: 1.1rem;
+        }
+
+        .footer-contact ul li span {
+            color: rgba(255, 255, 255, 0.8);
+            font-size: 1rem;
+            line-height: 1.5;
+        }
+
+        .footer-social {
+            flex: 1;
+            min-width: 200px;
+        }
+
+        .footer-social h3 {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 1.3rem;
+            margin-bottom: 20px;
+            color: white;
+            font-weight: 600;
+            position: relative;
+            display: inline-block;
+        }
+
+        .footer-social h3::after {
+            content: '';
+            position: absolute;
+            bottom: -8px;
+            left: 0;
+            width: 40px;
+            height: 3px;
+            background: var(--gradient-1);
+            border-radius: 2px;
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .social-icons a {
+            width: 50px;
+            height: 50px;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            transition: var(--transition);
+            font-size: 1.3rem;
+        }
+
+        .social-icons a:hover {
+            background: var(--gradient-1);
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0, 102, 255, 0.4);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: rgba(255, 255, 255, 0.6);
+            font-size: 0.95rem;
+        }
+
+        /* Card reveal animation */
+        @keyframes cardReveal {
+            to {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+        }
+
+        /* Responsive adjustments for row layouts */
+        @media (max-width: 1200px) {
+            .service-card,
+            .portfolio-item,
+            .team-member,
+            .insight-card {
+                width: 280px;
+            }
+            
+            .service-card {
+                height: 320px;
+            }
+            
+            .portfolio-item {
+                height: 200px;
+            }
+            
+            .team-member {
+                height: 420px;
+            }
+            
+            .team-img {
+                height: 240px;
+            }
+            
+            .insight-card {
+                width: 320px;
+                height: 420px;
+            }
+        }
+
+        @media (max-width: 992px) {
+            .service-card,
+            .portfolio-item,
+            .team-member,
+            .insight-card {
+                width: 280px;
+            }
+            
+            .service-card {
+                height: 320px;
+            }
+            
+            .portfolio-item {
+                height: 200px;
+            }
+            
+            .team-member {
+                height: 420px;
+            }
+            
+            .team-img {
+                height: 240px;
+            }
+            
+            .insight-card {
+                width: 320px;
+                height: 420px;
+            }
+            
+            /* Contact section responsive */
+            .contact-container {
+                flex-direction: column;
+            }
+            
+            .contact-info {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            /* Footer responsive */
+            .footer-top {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .footer-about {
+                text-align: center;
+                margin: 0 auto;
+            }
+            
+            .footer-subscribe {
+                max-width: 100%;
+            }
+            
+            .subscribe-form {
+                flex-direction: column;
+            }
+            
+            .subscribe-form input,
+            .subscribe-form button {
+                width: 100%;
+                border-radius: 50px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .hamburger {
+                display: block;
+            }
+            
+            .nav-links {
+                position: fixed;
+                top: 70px;
+                left: 0;
+                width: 100%;
+                background: rgba(255, 255, 255, 0.95);
+                backdrop-filter: blur(15px);
+                -webkit-backdrop-filter: blur(15px);
+                flex-direction: column;
+                align-items: center;
+                padding: 30px 0;
+                box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+                transform: translateY(-150%);
+                transition: var(--transition);
+            }
+            
+            .nav-links.active {
+                transform: translateY(0);
+            }
+            
+            .nav-links li {
+                margin: 15px 0;
+            }
+            
+            .nav-actions {
+                display: none;
+            }
+            
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            
+            .hero p {
+                font-size: 1rem;
+            }
+            
+            .section {
+                padding: 80px 0;
+            }
+            
+            .section-title h2 {
+                font-size: 2rem;
+            }
+            
+            .contact-form {
+                padding: 30px 20px;
+            }
+            
+            .services-grid,
+            .portfolio-grid,
+            .team-grid,
+            .insights-grid {
+                justify-content: center;
+            }
+            
+            .service-card,
+            .portfolio-item,
+            .team-member,
+            .insight-card {
+                width: 280px;
+            }
+            
+            .service-card {
+                height: 320px;
+            }
+            
+            .portfolio-item {
+                height: 200px;
+            }
+            
+            .team-member {
+                height: 420px;
+            }
+            
+            .team-img {
+                height: 240px;
+            }
+            
+            .insight-card {
+                width: 320px;
+                height: 420px;
+            }
+            
+            /* Contact section responsive */
+            .contact-info {
+                grid-template-columns: 1fr;
+            }
+            
+            .info-item {
+                height: auto;
+                min-height: 220px;
+            }
+            
+            /* AI Chat Window */
+            .ai-chat-window {
+                width: 90%;
+                right: 5%;
+                left: 5%;
+                max-width: 350px;
+                bottom: 80px; /* Adjusted to be visible above the floating button */
+            }
+            
+            /* Footer responsive adjustments */
+            .footer-middle {
+                flex-direction: column;
+                gap: 30px;
+            }
+            
+            .footer-links,
+            .footer-contact,
+            .footer-social {
+                text-align: center;
+            }
+            
+            .footer-links h3::after,
+            .footer-contact h3::after,
+            .footer-social h3::after {
+                left: 50%;
+                transform: translateX(-50%);
+            }
+            
+            .footer-contact ul li {
+                justify-content: center;
+            }
+            
+            .social-icons {
+                justify-content: center;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+            
+            .section-title h2 {
+                font-size: 1.7rem;
+            }
+            
+            .service-card,
+            .portfolio-item,
+            .team-member,
+            .insight-card {
+                width: 100%;
+                max-width: 320px;
+            }
+            
+            .service-card {
+                height: auto;
+                min-height: 320px;
+            }
+            
+            .portfolio-item {
+                height: 220px;
+            }
+            
+            .team-member {
+                height: auto;
+                min-height: 420px;
+            }
+            
+            .team-img {
+                height: 260px;
+            }
+            
+            .insight-card {
+                width: 100%;
+                max-width: 320px;
+                height: auto;
+                min-height: 420px;
+            }
+            
+            /* Contact section responsive */
+            .contact-info {
+                grid-template-columns: 1fr;
+            }
+            
+            .info-item {
+                width: 100%;
+                max-width: 320px;
+                height: auto;
+                min-height: 220px;
+            }
+            
+            /* Footer responsive adjustments */
+            .footer-logo {
+                font-size: 1.8rem;
+            }
+            
+            .footer-logo i {
+                font-size: 1.8rem;
+            }
+            
+            .footer-subscribe h3 {
+                font-size: 1.3rem;
+            }
+            
+            .footer-links h3,
+            .footer-contact h3,
+            .footer-social h3 {
+                font-size: 1.2rem;
+            }
+        }
+
+        /* Animation on scroll */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="animated-bg"></div>
+    
+    <!-- Particles -->
+    <div class="particles" id="particles"></div>
+    
+    <!-- Neural Connections -->
+    <div class="neural-connections" id="neural-connections"></div>
+
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="ai-loader">
+            <div class="ai-loader-circle"></div>
+            <div class="ai-loader-circle"></div>
+            <div class="ai-loader-circle"></div>
+        </div>
+        <div class="preloader-text">Initializing AI...</div>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <a href="#" class="logo">
+                    <i class="fas fa-brain"></i>
+                    Apexcify
+                </a>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#team">Team</a></li>
+                    <li><a href="#insights">AI Insights</a></li>
+                    <li><a href="#testimonials">Testimonials</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <div class="nav-search">
+                        <i class="fas fa-search"></i>
+                        <input type="text" placeholder="Search...">
+                    </div>
+                </div>
+                <button class="hamburger">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-badge">AI-POWERED INNOVATION</div>
+            <h1>Transforming Ideas Into Intelligent Reality</h1>
+            <p>We harness the power of artificial intelligence to create cutting-edge solutions that revolutionize industries and elevate human potential.</p>
+            <div class="hero-buttons">
+                <a href="#services" class="btn btn-primary">Explore Services</a>
+                <a href="#portfolio" class="btn btn-secondary">View Portfolio</a>
+                <a href="#contact" class="btn btn-accent">Contact Us</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section">
+        <div class="container">
+            <div class="section-title fade-in">
+                <h2>AI-Powered Services</h2>
+                <p>Our intelligent solutions leverage cutting-edge AI technologies to solve complex business challenges.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>Machine Learning</h3>
+                    <p>Advanced ML algorithms that learn from data to make intelligent predictions and automate complex decision-making processes.</p>
+                    <a href="#" class="btn btn-turquoise">Learn More</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <h3>Computer Vision</h3>
+                    <p>State-of-the-art image and video analysis systems that enable machines to interpret and understand visual information.</p>
+                    <a href="#" class="btn btn-orange">Learn More</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <h3>Natural Language Processing</h3>
+                    <p>Systems that enable human-like communication between humans and machines.</p>
+                    <a href="#" class="btn btn-green">Learn More</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Predictive Analytics</h3>
+                    <p>Powerful forecasting models that analyze historical data to predict future trends and optimize business strategies.</p>
+                    <a href="#" class="btn btn-turquoise">Learn More</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>AI Security</h3>
+                    <p>Intelligent cybersecurity solutions that use machine learning to detect and prevent sophisticated cyber threats.</p>
+                    <a href="#" class="btn btn-orange">Learn More</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3>Automation & Robotics</h3>
+                    <p>Intelligent automation systems that streamline operations and enhance productivity across industries.</p>
+                    <a href="#" class="btn btn-green">Learn More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="section portfolio">
+        <div class="container">
+            <div class="section-title fade-in">
+                <h2>AI Innovation Portfolio</h2>
+                <p>Explore our groundbreaking projects that showcase the transformative power of artificial intelligence.</p>
+            </div>
+            <div class="filter-buttons fade-in">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="ai">AI Solutions</button>
+                <button class="filter-btn" data-filter="ml">Machine Learning</button>
+                <button class="filter-btn" data-filter="cv">Computer Vision</button>
+            </div>
+            <div class="portfolio-grid">
+                <div class="portfolio-item" data-category="ai">
+                    <img src="images/healthcare.jpeg" alt="AI Project 1" loading="lazy">
+                    <div class="portfolio-overlay">
+                        <div class="portfolio-info">
+                            <h3>Neural Healthcare Platform</h3>
+                            <p>AI-Powered Diagnostics</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="ml">
+                    <img src="images/finance.jpeg" alt="ML Project 1" loading="lazy">
+                    <div class="portfolio-overlay">
+                        <div class="portfolio-info">
+                            <h3>Predictive Finance Engine</h3>
+                            <p>Machine Learning Analytics</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="cv">
+                    <img src="images/system.jpeg" alt="CV Project 1" loading="lazy">
+                    <div class="portfolio-overlay">
+                        <div class="portfolio-info">
+                            <h3>Smart Vision System</h3>
+                            <p>Computer Vision Technology</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="ai">
+                    <img src="images/assistant.jpeg" alt="AI Project 2" loading="lazy">
+                    <div class="portfolio-overlay">
+                        <div class="portfolio-info">
+                            <h3>Conversational AI Assistant</h3>
+                            <p>Natural Language Processing</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="ml">
+                    <img src="images/search.jpeg" loading="lazy">
+                    <div class="portfolio-overlay">
+                        <div class="portfolio-info">
+                            <h3>Intelligent Recommendation Engine</h3>
+                            <p>Personalization Algorithms</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="cv">
+                    <img src="images/vehical.jpeg" alt="CV Project 2" loading="lazy">
+                    <div class="portfolio-overlay">
+                        <div class="portfolio-info">
+                            <h3>Autonomous Vehicle Vision</h3>
+                            <p>Real-time Object Detection</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section - Enhanced Design -->
+    <section id="team" class="section team">
+        <div class="container">
+            <div class="section-title fade-in">
+                <h2>AI Visionaries</h2>
+                <p>Meet the brilliant minds pioneering the future of artificial intelligence.</p>
+            </div>
+            <div class="team-grid">
+                <div class="team-member fade-in">
+                    <div class="team-img">
+                        <img src="images/joshan.jpeg" alt="Team Member 1" loading="lazy">
+                        <div class="team-social">
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h3>Dr. Alex Johnson</h3>
+                        <p>Chief AI Officer</p>
+                        <span class="position">Leadership</span>
+                        <span class="project">Neural Networks Project</span>
+                    </div>
+                </div>
+                <div class="team-member fade-in">
+                    <div class="team-img">
+                        <img src="images/sarah.jpeg" alt="Team Member 2" loading="lazy">
+                        <div class="team-social">
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h3>Dr. Sarah Williams</h3>
+                        <p>Head of Machine Learning</p>
+                        <span class="position">Research</span>
+                        <span class="project">Deep Learning Initiative</span>
+                    </div>
+                </div>
+                <div class="team-member fade-in">
+                    <div class="team-img">
+                        <img src="images/michel.jpeg" alt="Team Member 3" loading="lazy">
+                        <div class="team-social">
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h3>Dr. Michael Chen</h3>
+                        <p>Computer Vision Lead</p>
+                        <span class="position">Engineering</span>
+                        <span class="project">Vision AI Platform</span>
+                    </div>
+                </div>
+                <div class="team-member fade-in">
+                    <div class="team-img">
+                        <img src="images/emily.jpeg" loading="lazy">
+                        <div class="team-social">
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h3>Dr. Emily Rodriguez</h3>
+                        <p>NLP Research Director</p>
+                        <span class="position">Innovation</span>
+                        <span class="project">Language AI Project</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI Insights Section -->
+    <section id="insights" class="section ai-insights">
+        <div class="container">
+            <div class="section-title fade-in">
+                <h2>AI Insights & Trends</h2>
+                <p>Stay updated with the latest developments in artificial intelligence and machine learning.</p>
+            </div>
+            <div class="insights-grid">
+                <div class="insight-card fade-in">
+                    <div class="insight-img">
+                        <img src="images/business.jpeg" alt="AI Insight 1" loading="lazy">
+                    </div>
+                    <div class="insight-content">
+                        <span class="insight-date">June 15, 2023</span>
+                        <h3>The Future of Generative AI in Business</h3>
+                        <p>Exploring how generative AI models are transforming industries and creating new opportunities for innovation.</p>
+                        <a href="#" class="btn btn-primary">Read More</a>
+                    </div>
+                </div>
+                <div class="insight-card fade-in">
+                    <div class="insight-img">
+                        <img src="images/vision.jpeg" alt="AI Insight 2" loading="lazy">
+                    </div>
+                    <div class="insight-content">
+                        <span class="insight-date">May 28, 2023</span>
+                        <h3>Breakthrough in Computer Vision Technology</h3>
+                        <p>New neural network architecture achieves unprecedented accuracy in real-time object detection and recognition.</p>
+                        <a href="#" class="btn btn-secondary">Read More</a>
+                    </div>
+                </div>
+                <div class="insight-card fade-in">
+                    <div class="insight-img">
+                        <img src="images/building.jpeg" alt="AI Insight 3" loading="lazy">
+                    </div>
+                    <div class="insight-content">
+                        <span class="insight-date">May 10, 2023</span>
+                        <h3>Ethical AI: Building Responsible Systems</h3>
+                        <p>Addressing the challenges of bias, fairness, and transparency in artificial intelligence development.</p>
+                        <a href="#" class="btn btn-accent">Read More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="section testimonials">
+        <div class="container">
+            <div class="section-title fade-in">
+                <h2>Client Success Stories</h2>
+                <p>Discover how our AI solutions have transformed businesses across industries.</p>
+            </div>
+            <div class="testimonial-slider fade-in">
+                <div class="testimonial active">
+                    <p class="testimonial-text">"Apexcify's AI solutions revolutionized our healthcare operations. Their predictive analytics reduced patient wait times by 60% and improved diagnostic accuracy beyond our expectations. Truly transformative technology!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-img">
+                            <img src="images/joshan.jpeg" alt="Client 1" loading="lazy">
+                        </div>
+                        <div class="author-info">
+                            <h4>Dr. James Wilson</h4>
+                            <p>CEO, MedTech Innovations</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial">
+                    <p class="testimonial-text">"The computer vision system developed by Apexcify transformed our manufacturing process. Quality control errors decreased by 85% and production efficiency increased by 40%. An incredible return on investment!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-img">
+                            <img src="images/sarah.jpeg" alt="Client 2" loading="lazy">
+                        </div>
+                        <div class="author-info">
+                            <h4>Lisa Thompson</h4>
+                            <p>Operations Director, Precision Manufacturing</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial">
+                    <p class="testimonial-text">"Apexcify's NLP solution transformed our customer service operations. Response times improved by 70% and customer satisfaction scores reached all-time highs. Their AI technology is truly game-changing!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-img">
+                            <img src="images/michel.jpeg" alt="Client 3" loading="lazy">
+                        </div>
+                        <div class="author-info">
+                            <h4>Robert Garcia</h4>
+                            <p>CTO, Global Customer Solutions</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-nav">
+                <div class="testimonial-prev">
+                    <i class="fas fa-chevron-left"></i>
+                </div>
+                <div class="testimonial-next">
+                    <i class="fas fa-chevron-right"></i>
+                </div>
+            </div>
+            <div class="testimonial-dots">
+                <span class="dot active"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section - Updated Layout -->
+    <section id="contact" class="section contact">
+        <div class="container">
+            <div class="section-title fade-in">
+                <h2>Connect With Our AI Experts</h2>
+                <p>Ready to transform your business with artificial intelligence? Let's start the conversation.</p>
+            </div>
+            
+            <div class="contact-container">
+                <div class="contact-form-wrapper fade-in">
+                    <form class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Your Email</label>
+                            <input type="email" id="email" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Project Interest</label>
+                            <input type="text" id="subject" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Tell Us About Your Project</label>
+                            <textarea id="message" class="form-control" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+                
+                <div class="contact-info-wrapper fade-in">
+                    <div class="contact-info">
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <h3>Innovation Hub</h3>
+                            <p>123 AI Boulevard, Silicon Valley, CA 94025</p>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <i class="fas fa-phone-alt"></i>
+                            </div>
+                            <h3>Direct Line</h3>
+                            <p>+1 (555) 123-AI-TECH</p>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <h3>Email Us</h3>
+                            <p>innovation@apexcify.ai</p>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <h3>Business Hours</h3>
+                            <p>Mon-Fri: 9AM-6PM PST</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer - Enhanced Design -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-top">
+                <div class="footer-about">
+                    <a href="#" class="footer-logo">
+                        <i class="fas fa-brain"></i>
+                        Apexcify
+                    </a>
+                    <p>Pioneering the future of AI with innovative solutions that transform industries and elevate human potential.</p>
+                </div>
+                
+                <div class="footer-subscribe">
+                    <h3>Subscribe to AI Insights</h3>
+                    <p>Stay updated with the latest AI trends and innovations delivered to your inbox.</p>
+                    <form class="subscribe-form">
+                        <input type="email" placeholder="Your Email Address" required>
+                        <button type="submit">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-middle">
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#portfolio">Portfolio</a></li>
+                        <li><a href="#team">Team</a></li>
+                        <li><a href="#insights">AI Insights</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h3>Contact Information</h3>
+                    <ul>
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>123 AI Boulevard, Silicon Valley, CA 94025</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone-alt"></i>
+                            <span>+1 (555) 123-AI-TECH</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <span>innovation@apexcify.ai</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-clock"></i>
+                            <span>Mon-Fri: 9AM-6PM PST</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="footer-social">
+                    <h3>Follow Us</h3>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 Apexcify Technologies. All rights reserved. | Privacy Policy | Terms of Service</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- AI Assistant Button -->
+    <div class="ai-assistant" id="aiAssistant">
+        <i class="fas fa-robot"></i>
+    </div>
+
+    <!-- AI Chat Window -->
+    <div class="ai-chat-window" id="aiChatWindow">
+        <div class="ai-chat-header">
+            <h3>AI Assistant</h3>
+            <button class="ai-chat-close" id="aiChatClose">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="ai-chat-body" id="aiChatBody">
+            <div class="ai-message">
+                <div class="ai-message-avatar">
+                    <i class="fas fa-robot"></i>
+                </div>
+                <div class="ai-message-content">
+                    Hello! I'm your AI assistant. How can I help you today?
+                </div>
+            </div>
+        </div>
+        <div class="ai-chat-input">
+            <input type="text" id="aiChatInput" placeholder="Type your message...">
+            <button class="ai-chat-send" id="aiChatSend">
+                <i class="fas fa-paper-plane"></i>
+            </button>
+        </div>
+    </div>
+
+    <script>
+        // Performance optimization: Throttle function
+        function throttle(func, limit) {
+            let inThrottle;
+            return function() {
+                const args = arguments;
+                const context = this;
+                if (!inThrottle) {
+                    func.apply(context, args);
+                    inThrottle = true;
+                    setTimeout(() => inThrottle = false, limit);
+                }
+            };
+        }
+
+        // Create particles with glassmorphism effect
+        function createParticles() {
+            const particlesContainer = document.getElementById('particles');
+            const particleCount = 15; // Reduced for better performance
+            
+            for (let i = 0; i < particleCount; i++) {
+                const particle = document.createElement('div');
+                particle.classList.add('particle');
+                
+                const size = Math.random() * 12 + 6;
+                particle.style.width = `${size}px`;
+                particle.style.height = `${size}px`;
+                
+                particle.style.left = `${Math.random() * 100}%`;
+                particle.style.top = `${Math.random() * 100}%`;
+                
+                particle.style.animationDuration = `${Math.random() * 40 + 20}s`;
+                particle.style.animationDelay = `${Math.random() * 5}s`;
+                
+                particlesContainer.appendChild(particle);
+            }
+        }
+
+        // Create neural connections
+        function createNeuralConnections() {
+            const connectionsContainer = document.getElementById('neural-connections');
+            const connectionCount = 10; // Reduced for better performance
+            
+            for (let i = 0; i < connectionCount; i++) {
+                const connection = document.createElement('div');
+                connection.classList.add('connection');
+                
+                connection.style.left = `${Math.random() * 100}%`;
+                connection.style.top = `${Math.random() * 100}%`;
+                
+                const length = Math.random() * 200 + 100;
+                const angle = Math.random() * 360;
+                
+                connection.style.width = `${length}px`;
+                connection.style.transform = `rotate(${angle}deg)`;
+                
+                connection.style.animationDuration = `${Math.random() * 10 + 5}s`;
+                connection.style.animationDelay = `${Math.random() * 3}s`;
+                
+                connectionsContainer.appendChild(connection);
+            }
+        }
+
+        // Initialize visual effects
+        createParticles();
+        createNeuralConnections();
+
+        // Preloader
+        window.addEventListener('load', function() {
+            const preloader = document.querySelector('.preloader');
+            setTimeout(() => {
+                preloader.classList.add('hidden');
+            }, 1500); // Reduced for faster loading
+        });
+
+        // Header scroll effect (throttled)
+        window.addEventListener('scroll', throttle(function() {
+            const header = document.querySelector('header');
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        }, 100));
+
+        // Mobile menu toggle
+        const hamburger = document.querySelector('.hamburger');
+        const navLinks = document.querySelector('.nav-links');
+
+        hamburger.addEventListener('click', function() {
+            navLinks.classList.toggle('active');
+        });
+
+        // Close mobile menu when clicking on a link
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', function() {
+                navLinks.classList.remove('active');
+            });
+        });
+
+        // Portfolio filtering
+        const filterButtons = document.querySelectorAll('.filter-btn');
+        const portfolioItems = document.querySelectorAll('.portfolio-item');
+
+        filterButtons.forEach(button => {
+            button.addEventListener('click', function() {
+                filterButtons.forEach(btn => btn.classList.remove('active'));
+                this.classList.add('active');
+                
+                const filter = this.getAttribute('data-filter');
+                
+                portfolioItems.forEach(item => {
+                    if (filter === 'all' || item.getAttribute('data-category') === filter) {
+                        item.style.display = 'block';
+                        setTimeout(() => {
+                            item.style.opacity = '1';
+                            item.style.transform = 'scale(1)';
+                        }, 10);
+                    } else {
+                        item.style.opacity = '0';
+                        item.style.transform = 'scale(0.8)';
+                        setTimeout(() => {
+                            item.style.display = 'none';
+                        }, 300);
+                    }
+                });
+            });
+        });
+
+        // Testimonial slider
+        const testimonials = document.querySelectorAll('.testimonial');
+        const dots = document.querySelectorAll('.dot');
+        const testimonialPrev = document.querySelector('.testimonial-prev');
+        const testimonialNext = document.querySelector('.testimonial-next');
+        
+        let currentTestimonial = 0;
+
+        function showTestimonial(index) {
+            testimonials.forEach(testimonial => testimonial.classList.remove('active'));
+            dots.forEach(dot => dot.classList.remove('active'));
+            
+            testimonials[index].classList.add('active');
+            dots[index].classList.add('active');
+            
+            currentTestimonial = index;
+        }
+
+        testimonialPrev.addEventListener('click', function() {
+            let index = currentTestimonial - 1;
+            if (index < 0) index = testimonials.length - 1;
+            showTestimonial(index);
+        });
+
+        testimonialNext.addEventListener('click', function() {
+            let index = currentTestimonial + 1;
+            if (index >= testimonials.length) index = 0;
+            showTestimonial(index);
+        });
+
+        dots.forEach((dot, index) => {
+            dot.addEventListener('click', function() {
+                showTestimonial(index);
+            });
+        });
+
+        // Auto-rotate testimonials
+        setInterval(function() {
+            let index = currentTestimonial + 1;
+            if (index >= testimonials.length) index = 0;
+            showTestimonial(index);
+        }, 8000);
+
+        // AI Assistant Chat
+        const aiAssistant = document.getElementById('aiAssistant');
+        const aiChatWindow = document.getElementById('aiChatWindow');
+        const aiChatClose = document.getElementById('aiChatClose');
+        const aiChatInput = document.getElementById('aiChatInput');
+        const aiChatSend = document.getElementById('aiChatSend');
+        const aiChatBody = document.getElementById('aiChatBody');
+
+        // Open chat window from floating button
+        aiAssistant.addEventListener('click', function() {
+            aiChatWindow.style.display = 'flex';
+        });
+
+        // Close chat window
+        aiChatClose.addEventListener('click', function() {
+            aiChatWindow.style.display = 'none';
+        });
+
+        function addAIMessage(message, isUser = false) {
+            const messageDiv = document.createElement('div');
+            messageDiv.classList.add('ai-message');
+            if (isUser) messageDiv.classList.add('user');
+            
+            const avatarDiv = document.createElement('div');
+            avatarDiv.classList.add('ai-message-avatar');
+            avatarDiv.innerHTML = isUser ? '<i class="fas fa-user"></i>' : '<i class="fas fa-robot"></i>';
+            
+            const contentDiv = document.createElement('div');
+            contentDiv.classList.add('ai-message-content');
+            contentDiv.textContent = message;
+            
+            messageDiv.appendChild(avatarDiv);
+            messageDiv.appendChild(contentDiv);
+            
+            aiChatBody.appendChild(messageDiv);
+            aiChatBody.scrollTop = aiChatBody.scrollHeight;
+        }
+
+        function sendAIMessage() {
+            const message = aiChatInput.value.trim();
+            if (message === '') return;
+            
+            addAIMessage(message, true);
+            aiChatInput.value = '';
+            
+            // Simulate AI response
+            setTimeout(() => {
+                const responses = [
+                    "I understand your question. Our AI solutions can help with that.",
+                    "That's a great question! Let me connect you with our experts.",
+                    "Thank you for your interest. I'll forward your inquiry to our team.",
+                    "Our AI-powered services are designed to address exactly those challenges.",
+                    "I'd be happy to provide more information about our AI solutions."
+                ];
+                const randomResponse = responses[Math.floor(Math.random() * responses.length)];
+                addAIMessage(randomResponse);
+            }, 1000);
+        }
+
+        aiChatSend.addEventListener('click', sendAIMessage);
+        aiChatInput.addEventListener('keypress', function(e) {
+            if (e.key === 'Enter') {
+                sendAIMessage();
+            }
+        });
+
+        // Form submission
+        const contactForm = document.querySelector('.contact-form');
+        const subscribeForm = document.querySelector('.subscribe-form');
+
+        contactForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('name').value;
+            
+            const notification = document.createElement('div');
+            notification.style.cssText = `
+                position: fixed;
+                top: 20px;
+                right: 20px;
+                background: var(--gradient-1);
+                color: white;
+                padding: 20px 25px;
+                border-radius: 12px;
+                box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+                z-index: 3000;
+                animation: slideIn 0.5s ease;
+                max-width: 350px;
+                font-family: 'Space Grotesk', sans-serif;
+            `;
+            notification.innerHTML = `
+                <h4 style="margin-bottom: 8px; font-size: 1.2rem;">Message Sent!</h4>
+                <p style="font-size: 1rem;">Thank you, ${name}! We'll get back to you soon.</p>
+            `;
+            
+            document.body.appendChild(notification);
+            
+            setTimeout(() => {
+                notification.style.animation = 'slideOut 0.5s ease';
+                setTimeout(() => {
+                    document.body.removeChild(notification);
+                }, 500);
+            }, 5000);
+            
+            contactForm.reset();
+        });
+
+        subscribeForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const email = this.querySelector('input[type="email"]').value;
+            
+            const notification = document.createElement('div');
+            notification.style.cssText = `
+                position: fixed;
+                top: 20px;
+                right: 20px;
+                background: var(--gradient-2);
+                color: white;
+                padding: 20px 25px;
+                border-radius: 12px;
+                box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+                z-index: 3000;
+                animation: slideIn 0.5s ease;
+                max-width: 350px;
+                font-family: 'Space Grotesk', sans-serif;
+            `;
+            notification.innerHTML = `
+                <h4 style="margin-bottom: 8px; font-size: 1.2rem;">Subscribed!</h4>
+                <p style="font-size: 1rem;">Thank you for subscribing to our AI insights!</p>
+            `;
+            
+            document.body.appendChild(notification);
+            
+            setTimeout(() => {
+                notification.style.animation = 'slideOut 0.5s ease';
+                setTimeout(() => {
+                    document.body.removeChild(notification);
+                }, 500);
+            }, 5000);
+            
+            this.reset();
+        });
+
+        // Add slide animations
+        const style = document.createElement('style');
+        style.textContent = `
+            @keyframes slideIn {
+                from { transform: translateX(100%); opacity: 0; }
+                to { transform: translateX(0); opacity: 1; }
+            }
+            
+            @keyframes slideOut {
+                from { transform: translateX(0); opacity: 1; }
+                to { transform: translateX(100%); opacity: 0; }
+            }
+        `;
+        document.head.appendChild(style);
+
+        // Animation on scroll (optimized)
+        const fadeElements = document.querySelectorAll('.fade-in');
+        
+        function checkFade() {
+            fadeElements.forEach(element => {
+                const elementTop = element.getBoundingClientRect().top;
+                const elementBottom = element.getBoundingClientRect().bottom;
+                
+                if (elementTop < window.innerHeight && elementBottom > 0) {
+                    element.classList.add('visible');
+                }
+            });
+        }
+        
+        // Check on load
+        checkFade();
+        
+        // Check on scroll (throttled)
+        window.addEventListener('scroll', throttle(checkFade, 100));
+
+        // Simplified parallax effect (throttled)
+        window.addEventListener('scroll', throttle(function() {
+            const scrolled = window.pageYOffset;
+            const heroContent = document.querySelector('.hero-content');
+            
+            if (heroContent) {
+                heroContent.style.transform = `translateY(${scrolled * 0.4}px)`;
+                heroContent.style.opacity = 1 - scrolled / 700;
+            }
+        }, 50));
+
+        // Function to check if element is in viewport
+        function isInViewport(element) {
+            const rect = element.getBoundingClientRect();
+            return (
+                rect.top >= 0 &&
+                rect.left >= 0 &&
+                rect.bottom <= (window.innerHeight || document.documentElement.clientHeight) &&
+                rect.right <= (window.innerWidth || document.documentElement.clientWidth)
+            );
+        }
+
+        // Function to handle scroll animations
+        function handleScrollAnimations() {
+            const serviceCards = document.querySelectorAll('.service-card');
+            const portfolioItems = document.querySelectorAll('.portfolio-item');
+            const teamMembers = document.querySelectorAll('.team-member');
+            const insightCards = document.querySelectorAll('.insight-card');
+            
+            serviceCards.forEach(card => {
+                if (isInViewport(card)) {
+                    card.style.animationPlayState = 'running';
+                }
+            });
+            
+            portfolioItems.forEach(item => {
+                if (isInViewport(item)) {
+                    item.style.animationPlayState = 'running';
+                }
+            });
+            
+            teamMembers.forEach(member => {
+                if (isInViewport(member)) {
+                    member.style.animationPlayState = 'running';
+                }
+            });
+            
+            insightCards.forEach(card => {
+                if (isInViewport(card)) {
+                    card.style.animationPlayState = 'running';
+                }
+            });
+        }
+
+        // Initially pause all animations and set delays
+        document.addEventListener('DOMContentLoaded', function() {
+            const serviceCards = document.querySelectorAll('.service-card');
+            const portfolioItems = document.querySelectorAll('.portfolio-item');
+            const teamMembers = document.querySelectorAll('.team-member');
+            const insightCards = document.querySelectorAll('.insight-card');
+            
+            // Set animation delays for service cards in row layout
+            serviceCards.forEach((card, index) => {
+                card.style.animationDelay = `${index * 0.1}s`;
+                card.style.animationPlayState = 'paused';
+            });
+            
+            // Set animation delays for portfolio items in row layout
+            portfolioItems.forEach((item, index) => {
+                item.style.animationDelay = `${index * 0.1}s`;
+                item.style.animationPlayState = 'paused';
+            });
+            
+            // Set animation delays for team members in row layout
+            teamMembers.forEach((member, index) => {
+                member.style.animationDelay = `${index * 0.1}s`;
+                member.style.animationPlayState = 'paused';
+            });
+            
+            // Set animation delays for insight cards in row layout
+            insightCards.forEach((card, index) => {
+                card.style.animationDelay = `${index * 0.1}s`;
+                card.style.animationPlayState = 'paused';
+            });
+            
+            // Check on load
+            handleScrollAnimations();
+        });
+
+        // Check on scroll
+        window.addEventListener('scroll', handleScrollAnimations);
+    </script>
+</body>
+</html>
